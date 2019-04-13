@@ -1,28 +1,18 @@
-# Para ter a mensagem de bem vindo em seu servidor é bastante simples você só precisa de um canal com uma das opções abaixo
+## Já usou o Comando $mute e aconteceu esse erro?
+![](https://i.imgur.com/xxxhWfG.png)
 
-► **bem-vindo**
+### Então como outros comandos se você não configurou certos pontos o bot não poderá executar o comando por completo por isso ele falha mas vamos resolver isso.
 
-► **boas-vindas**
+## Possíveis erros
 
-► **👋bem-vindo**
+**Falta de canais de punição:**
 
-► **🔰bem-vindos🔰**
+O erro pode acontecer por falta de um canal de punição para resolver é bem simples é só escolher um dos canais abaixo e colocar no seu servidor
 
-► **👍ʙᴇᴍ﹣ᴠɪɴᴅᴏ👍**
+►  **👮punições👮**
 
-► **🦊boas-vindas🦊**
+►  **punições**
 
-► **bem-vindo-🚪**
+►  **punições-⛔**
 
-► **🚪bem-vindo🚪**
-
-► **🌟-bem-vindo**
-
-► **👦-bem-vindo-👦**
-
-► **📥 bem-vindo**
-
-► **💭chat-principal💭**
-
-
-E Pronto ![](https://i.imgur.com/yOnLrJf.png).
+►  **📛punições**
